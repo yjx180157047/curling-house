@@ -1,11 +1,11 @@
-// Curling House entrypoint (Node 22, standard library only): the game is this directory's
+// Curling House v1.1 entrypoint (Node 22, standard library only): the game is this directory's
 // game/ folder, one self-contained static HTML file a desktop browser loads offline
 // (game/index.html, no library and no network request), and this program hands it in.
 // It copies game/ and screenshots/ from beside this file to /output and writes
 // /output/dossier.json, the summary the judge reads, with the vendored make.fun library.
 // screenshots/ holds 3 or 4 PNG or JPEG screenshots of the game (the first by name is the cover).
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
+// Serve it locally with `node serve.ts`, then open http://localhost:8080 (offline, no build step).
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
